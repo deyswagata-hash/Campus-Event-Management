@@ -1,0 +1,19 @@
+@import "tailwindcss";
+@theme {
+  --color-ink: #0d1413;
+  --color-panel: #151f1d;
+  --color-line: #263a36;
+  --color-moss: #7fd1b9;
+  --color-ember: #f0a35e;
+  --color-mist: #a9bbb6;
+}
+body { background: #0d1413; color: #e6efec; font-family: system-ui, sans-serif;
+  background-image: radial-gradient(circle at 15% -10%, #173a33 0%, transparent 40%), radial-gradient(circle at 100% 0%, #3a2814 0%, transparent 35%);
+  background-attachment: fixed; }
+@layer components {
+  .card { @apply bg-panel border border-line rounded-2xl p-5 transition duration-200; }
+  .btn { @apply inline-block text-ink font-semibold rounded-xl px-5 py-2.5 text-sm cursor-pointer hover:brightness-110; background: linear-gradient(135deg,#f6b873,#ec8468); }
+  .btn-ghost { @apply inline-block border border-line text-mist rounded-xl px-5 py-2.5 text-sm cursor-pointer hover:text-white hover:border-moss; }
+  .input { @apply w-full bg-ink border border-line rounded-lg px-3 py-2 text-sm outline-none focus:border-moss; }
+  .label { @apply block text-xs text-mist mb-1; }
+}
